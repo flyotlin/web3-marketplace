@@ -1,0 +1,6 @@
+[submodule "contract"]
+	path = contract
+	url = git@github.com:flyotlin/web3-marketplace-contract.git
+[submodule "frontend"]
+	path = frontend
+	url = git@github.com:flyotlin/web3-marketplace-frontend.git
